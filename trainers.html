@@ -5,10 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Crossfits</title>
     <link rel="stylesheet" href="style.css" />
-    <script
-      src="https://kit.fontawesome.com/a5d713e4a6.js"
-      crossorigin="anonymous"
-    ></script>
   </head>
 
   <body>
@@ -18,8 +14,14 @@
           >Cross<span class="fits">fits</span></a
         >
 
-        <section class="nav-bar">
-          <ul>
+        <section class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </section>
+
+        <section>
+          <ul class="nav-bar" id="nav-bar">
             <li><a href="program.html">PROGRAM</a></li>
             <li><a href="trainers.html">OUR TRAINERS</a></li>
             <li><a href="news.html">NEWS</a></li>
@@ -29,53 +31,21 @@
         </section>
       </nav>
 
-      <section class="welcome-card-two">
+      <section class="welcome-card welcome-card-two">
         <h1>CROSSFITS'<br />TRAINERS</h1>
         <h5>FIND THE HEALTHY WAY</h5>
       </section>
     </header>
 
     <main>
-      <section class="featured-trainer-two featured-trainer">
-        <section class="featured-trainer-grid">
-          <section class="trainer-grid">
+      <section
+        class="featured-trainer-container featured-trainer-container-three"
+      >
+        <section class="featured-trainer featured-trainer-container-two">
+          <section class="featured-trainer-card">
             <figure>
               <img
                 src="img/profile-pic-3.webp"
-                alt="Mark Johnson Profile Picture"
-              />
-            </figure>
-            <h3>Mark Johnson</h3>
-            <p>
-              “Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-              Expedita et aliquam fuga dicta amet ad laborum error recusandae,
-              voluptatibus quam minima sed, saepe odio voluptatem. Sed unde hic,
-              vitae fugiat.”
-            </p>
-            <a href="">Make Me Your Trainer</a>
-          </section>
-
-          <section class="trainer-grid">
-            <figure>
-              <img
-                src="img/profile-pic-4.webp"
-                alt="Shane Holmes Profile Picture"
-              />
-            </figure>
-            <h3>Shane Holmes</h3>
-            <p>
-              “Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-              Expedita et aliquam fuga dicta amet ad laborum error recusandae,
-              voluptatibus quam minima sed, saepe odio voluptatem. Sed unde hic,
-              vitae fugiat.”
-            </p>
-            <a href="">Make Me Your Trainer</a>
-          </section>
-
-          <section class="trainer-grid">
-            <figure>
-              <img
-                src="img/profile-pic-1.webp"
                 alt="Shane Green Profile Picture"
               />
             </figure>
@@ -89,27 +59,10 @@
             <a href="">Make Me Your Trainer</a>
           </section>
 
-          <section class="trainer-grid">
+          <section class="featured-trainer-card">
             <figure>
               <img
-                src="img/profile-pic-2.webp"
-                alt="Shane Green Profile Picture"
-              />
-            </figure>
-            <h3>Joshua Green</h3>
-            <p>
-              “Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-              Expedita et aliquam fuga dicta amet ad laborum error recusandae,
-              voluptatibus quam minima sed, saepe odio voluptatem. Sed unde hic,
-              vitae fugiat.”
-            </p>
-            <a href="">Make Me Your Trainer</a>
-          </section>
-
-          <section class="trainer-grid">
-            <figure>
-              <img
-                src="img/profile-pic-3.webp"
+                src="img/profile-pic-4.webp"
                 alt="Mark Johnson Profile Picture"
               />
             </figure>
@@ -123,14 +76,14 @@
             <a href="">Make Me Your Trainer</a>
           </section>
 
-          <section class="trainer-grid">
+          <section class="featured-trainer-card">
             <figure>
               <img
-                src="img/profile-pic-4.webp"
-                alt="Shane Holmes Profile Picture"
+                src="img/profile-pic-1.webp"
+                alt="Katie Clarke Profile Picture"
               />
             </figure>
-            <h3>Shane Holmes</h3>
+            <h3>Katie Clarke</h3>
             <p>
               “Lorem ipsum dolor sit amet, consectetur adipisicing elit.
               Expedita et aliquam fuga dicta amet ad laborum error recusandae,
@@ -140,10 +93,27 @@
             <a href="">Make Me Your Trainer</a>
           </section>
 
-          <section class="trainer-grid">
+          <section class="featured-trainer-card">
             <figure>
               <img
-                src="img/profile-pic-1.webp"
+                src="img/profile-pic-2.webp"
+                alt="Joshua Creen Profile Picture"
+              />
+            </figure>
+            <h3>Joshua Creen</h3>
+            <p>
+              “Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+              Expedita et aliquam fuga dicta amet ad laborum error recusandae,
+              voluptatibus quam minima sed, saepe odio voluptatem. Sed unde hic,
+              vitae fugiat.”
+            </p>
+            <a href="">Make Me Your Trainer</a>
+          </section>
+
+          <section class="featured-trainer-card">
+            <figure>
+              <img
+                src="img/profile-pic-3.webp"
                 alt="Shane Green Profile Picture"
               />
             </figure>
@@ -157,14 +127,48 @@
             <a href="">Make Me Your Trainer</a>
           </section>
 
-          <section class="trainer-grid">
+          <section class="featured-trainer-card">
+            <figure>
+              <img
+                src="img/profile-pic-4.webp"
+                alt="Mark Johnson Profile Picture"
+              />
+            </figure>
+            <h3>Mark Johnson</h3>
+            <p>
+              “Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+              Expedita et aliquam fuga dicta amet ad laborum error recusandae,
+              voluptatibus quam minima sed, saepe odio voluptatem. Sed unde hic,
+              vitae fugiat.”
+            </p>
+            <a href="">Make Me Your Trainer</a>
+          </section>
+
+          <section class="featured-trainer-card">
+            <figure>
+              <img
+                src="img/profile-pic-1.webp"
+                alt="Katie Clarke Profile Picture"
+              />
+            </figure>
+            <h3>Katie Clarke</h3>
+            <p>
+              “Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+              Expedita et aliquam fuga dicta amet ad laborum error recusandae,
+              voluptatibus quam minima sed, saepe odio voluptatem. Sed unde hic,
+              vitae fugiat.”
+            </p>
+            <a href="">Make Me Your Trainer</a>
+          </section>
+
+          <section class="featured-trainer-card">
             <figure>
               <img
                 src="img/profile-pic-2.webp"
-                alt="Shane Green Profile Picture"
+                alt="Joshua Creen Profile Picture"
               />
             </figure>
-            <h3>Joshua Green</h3>
+            <h3>Joshua Creen</h3>
             <p>
               “Lorem ipsum dolor sit amet, consectetur adipisicing elit.
               Expedita et aliquam fuga dicta amet ad laborum error recusandae,
@@ -176,171 +180,140 @@
         </section>
       </section>
 
-      <section class="crossfit-exercise">
+      <section class="crossfit-container">
         <h2>Crossfit Exercises</h2>
-        <section class="crossfit-exercise-card crossfit-exercise-card-one">
-          <figure class="crossfit-exercise-img">
-            <img src="img/weightlifting.png" alt="Weight Lifting" />
-          </figure>
-          <section class="crossfit-exercise-text">
-            <h3>Weight Lifting</h3>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam
-              sapiente libero
-            </p>
-            <br />
-            <a href="">Learn More</a>
+        <section class="crossfit-exercise">
+          <section class="crossfit-exercise-card">
+            <figure class="crossfit-exercise-img">
+              <img src="img/weightlifting.png" alt="Weight Lifting" />
+            </figure>
+            <section class="crossfit-exercise-text">
+              <h3>Weight Lifting</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam
+                sapiente libero
+              </p>
+              <br />
+              <a href="">Learn More</a>
+            </section>
           </section>
-        </section>
 
-        <section class="crossfit-exercise-card crossfit-exercise-card-two">
-          <figure class="crossfit-exercise-img">
-            <img src="img/walking-exercise.png" alt="Walking Exercise" />
-          </figure>
-          <section class="crossfit-exercise-text">
-            <h3>Walking Exercise</h3>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam
-              sapiente libero
-            </p>
-            <br />
-            <a href="">Learn More</a>
+          <section class="crossfit-exercise-card">
+            <figure class="crossfit-exercise-img">
+              <img src="img/walking-exercise.png" alt="Walking Exercise" />
+            </figure>
+            <section class="crossfit-exercise-text">
+              <h3>Walking Exercise</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam
+                sapiente libero
+              </p>
+              <br />
+              <a href="">Learn More</a>
+            </section>
           </section>
-        </section>
 
-        <section class="crossfit-exercise-card crossfit-exercise-card-three">
-          <figure class="crossfit-exercise-img">
-            <img src="img/belly-crunches.png" alt="Belly Crunches" />
-          </figure>
-          <section class="crossfit-exercise-text">
-            <h3>Belly Crunches</h3>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam
-              sapiente libero
-            </p>
-            <br />
-            <a href="">Learn More</a>
+          <section class="crossfit-exercise-card">
+            <figure class="crossfit-exercise-img">
+              <img src="img/belly-crunches.png" alt="Belly Crunches" />
+            </figure>
+            <section class="crossfit-exercise-text">
+              <h3>Belly Crunches</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam
+                sapiente libero
+              </p>
+              <br />
+              <a href="">Learn More</a>
+            </section>
           </section>
-        </section>
 
-        <section class="crossfit-exercise-card crossfit-exercise-card-four">
-          <figure class="crossfit-exercise-img">
-            <img src="img/fitness.png" alt="Weight Lifting Partner" />
-          </figure>
-          <section class="crossfit-exercise-text">
-            <h3>Weight Lifting Partner</h3>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam
-              sapiente libero
-            </p>
-            <br />
-            <a href="">Learn More</a>
+          <section class="crossfit-exercise-card crossfit-exercise-card-four">
+            <figure class="crossfit-exercise-img">
+              <img src="img/fitness.png" alt="Weight Lifting Partner" />
+            </figure>
+            <section class="crossfit-exercise-text">
+              <h3>Weight Lifting Partner</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam
+                sapiente libero
+              </p>
+              <br />
+              <a href="">Learn More</a>
+            </section>
           </section>
-        </section>
 
-        <section class="crossfit-exercise-card crossfit-exercise-card-five">
-          <figure class="crossfit-exercise-img">
-            <img src="img/exercise-rolling.png" alt="Exercise Rolling" />
-          </figure>
-          <section class="crossfit-exercise-text">
-            <h3>Exercise Rolling</h3>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam
-              sapiente libero
-            </p>
-            <br />
-            <a href="">Learn More</a>
+          <section class="crossfit-exercise-card crossfit-exercise-card-five">
+            <figure class="crossfit-exercise-img">
+              <img src="img/exercise-rolling.png" alt="Exercise Rolling" />
+            </figure>
+            <section class="crossfit-exercise-text">
+              <h3>Exercise Rolling</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam
+                sapiente libero
+              </p>
+              <br />
+              <a href="">Learn More</a>
+            </section>
           </section>
-        </section>
 
-        <section class="crossfit-exercise-card crossfit-exercise-card-six">
-          <figure class="crossfit-exercise-img">
-            <img src="img/weight-training.png" alt="Lunge Plunk" />
-          </figure>
-          <section class="crossfit-exercise-text">
-            <h3>Lunge Plunk</h3>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam
-              sapiente libero
-            </p>
-            <br />
-            <a href="">Learn More</a>
+          <section class="crossfit-exercise-card crossfit-exercise-card-six">
+            <figure class="crossfit-exercise-img">
+              <img src="img/weight-training.png" alt="Lunge Plunk" />
+            </figure>
+            <section class="crossfit-exercise-text">
+              <h3>Lunge Plunk</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam
+                sapiente libero
+              </p>
+              <br />
+              <a href="">Learn More</a>
+            </section>
           </section>
         </section>
       </section>
 
-      <section class="testimonies">
+      <section class="testimonies-container">
         <h2>Testimonies</h2>
-        <section class="testimony-card">
-          <figure>
-            <img
-              src="img/profile-pic-2.webp"
-              alt="Mark Johnson Profile Picture"
-            />
-          </figure>
-          <section class="testimony-card-text">
-            <h3>Mark Johnson</h3>
-            <p>
-              <i>
-                "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Alias
-                accusantium qui optio, possimus necessitatibus voluptate aliquam
-                velit nostrum tempora ipsam!"
-              </i>
-            </p>
+        <section class="testimonies">
+          <section class="testimony-card">
+            <figure>
+              <img
+                src="img/profile-pic-2.webp"
+                alt="Mark Johnson Profile Picture"
+              />
+            </figure>
+            <section class="testimony-card-text">
+              <h3>Mark Johnson</h3>
+              <p>
+                <i>
+                  "Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Alias accusantium qui optio, possimus necessitatibus voluptate
+                  aliquam velit nostrum tempora ipsam!"
+                </i>
+              </p>
+            </section>
           </section>
-        </section>
 
-        <section class="testimony-card">
-          <figure>
-            <img
-              src="img/profile-pic-3.webp"
-              alt="Katie Johnson Profile Picture"
-            />
-          </figure>
-          <section class="testimony-card-text">
-            <h3>Katie Johnson</h3>
-            <p>
-              <i>
-                "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Alias
-                accusantium qui optio, possimus necessitatibus voluptate aliquam
-                velit nostrum tempora ipsam!"
-              </i>
-            </p>
-          </section>
-        </section>
-
-        <section class="testimony-card">
-          <figure>
-            <img src="img/profile-pic-4.webp" alt="Jane Mars Profile Picture" />
-          </figure>
-          <section class="testimony-card-text">
-            <h3>Jane Mars</h3>
-            <p>
-              <i>
-                "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Alias
-                accusantium qui optio, possimus necessitatibus voluptate aliquam
-                velit nostrum tempora ipsam!"
-              </i>
-            </p>
-          </section>
-        </section>
-
-        <section class="testimony-card">
-          <figure>
-            <img
-              src="img/profile-pic-1.webp"
-              alt="Shane Holmes Profile Picture"
-            />
-          </figure>
-          <section class="testimony-card-text">
-            <h3>Shane Holmes</h3>
-            <p>
-              <i>
-                "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Alias
-                accusantium qui optio, possimus necessitatibus voluptate aliquam
-                velit nostrum tempora ipsam!"
-              </i>
-            </p>
+          <section class="testimony-card">
+            <figure>
+              <img
+                src="img/profile-pic-1.webp"
+                alt="Shane Holmes Profile Picture"
+              />
+            </figure>
+            <section class="testimony-card-text">
+              <h3>Shane Holmes</h3>
+              <p>
+                <i>
+                  "Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Alias accusantium qui optio, possimus necessitatibus voluptate
+                  aliquam velit nostrum tempora ipsam!"
+                </i>
+              </p>
+            </section>
           </section>
         </section>
       </section>
@@ -396,5 +369,7 @@
         </p>
       </section>
     </footer>
+    <a href="#" id="back-to-top">&uArr;</a>
   </body>
+  <script src="index.js"></script>
 </html>

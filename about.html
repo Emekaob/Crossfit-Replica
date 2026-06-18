@@ -5,10 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Crossfits</title>
     <link rel="stylesheet" href="style.css" />
-    <script
-      src="https://kit.fontawesome.com/a5d713e4a6.js"
-      crossorigin="anonymous"
-    ></script>
   </head>
 
   <body>
@@ -18,8 +14,14 @@
           >Cross<span class="fits">fits</span></a
         >
 
-        <section class="nav-bar">
-          <ul>
+        <section class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </section>
+
+        <section>
+          <ul class="nav-bar" id="nav-bar">
             <li><a href="program.html">PROGRAM</a></li>
             <li><a href="trainers.html">OUR TRAINERS</a></li>
             <li><a href="news.html">NEWS</a></li>
@@ -36,7 +38,7 @@
     </header>
 
     <main>
-      <section class="the-club-card">
+      <section class="the-club-card the-club-card-two">
         <figure class="the-club-card-img">
           <img src="img/img_6.webp" alt="The Club Image" />
         </figure>
@@ -59,11 +61,9 @@
         </section>
       </section>
 
-      <section
-        class="featured-trainer-container featured-trainer-container-two"
-      >
+      <section class="featured-trainer-container">
         <h2>Our Team</h2>
-        <section class="featured-trainer">
+        <section class="featured-trainer featured-trainer-container-two">
           <section class="featured-trainer-card">
             <figure>
               <img
@@ -280,5 +280,7 @@
         </p>
       </section>
     </footer>
+    <a href="#" id="back-to-top">&uArr;</a>
   </body>
+  <script src="index.js"></script>
 </html>
